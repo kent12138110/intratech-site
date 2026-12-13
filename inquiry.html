@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Quote | IT Infrastructure</title>
+<meta name="description" content="Tell us about your procurement, deployment, operations, or IT asset recovery requirements.">
+<meta property="og:title" content="Request a Quote | IT Infrastructure">
+<meta property="og:description" content="Tell us about your procurement, deployment, operations, or IT asset recovery requirements.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="site-nav" aria-label="Main">
+  <div class="container">
+    <a class="brand" href="index.html">IntraTech</a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="nav-links">
+      <a href="index.html" data-page="">Home</a>
+      <a href="data-center-sourcing.html" data-page="data-center-sourcing">Data Center Sourcing</a>
+      <a href="procurement.html" data-page="procurement">Procurement</a>
+      <a href="deployment.html" data-page="deployment">Deployment</a>
+      <a href="operations.html" data-page="operations">Operations</a>
+      <a href="it-recycling.html" data-page="it-recycling">Recovery</a>
+      <a href="index.html#why-intratech" data-page="#about">About</a>
+      <a href="inquiry.html" data-page="inquiry">Contact</a>
+    </div>
+  </div>
+</nav>
+<main>
+<section class="inquiry bg-surface">
+  <div class="container reveal">
+    <p class="eyebrow">INQUIRY</p>
+    <h1>Request a quote</h1>
+    <p class="lead">Tell us what you need. One partner from procurement to recovery.</p>
+    <!-- Set data-endpoint to a form backend URL (e.g. Formspree, Basin, your own API) to post submissions.
+         Left empty, submitting opens the visitor's email client addressed to kent@intratechinfra.com. -->
+    <form class="form" id="inquiry-form" data-endpoint="">
+      <div class="field"><label for="Full Name">FULL NAME *</label><input id="Full Name" name="Full Name" type="text" placeholder="John Smith" required></div>
+      <div class="field"><label for="Email">EMAIL *</label><input id="Email" name="Email" type="email" placeholder="john@company.com" required></div>
+      <div class="field"><label for="Company">COMPANY *</label><input id="Company" name="Company" type="text" placeholder="Company name" required></div>
+      <div class="field"><label for="Phone">PHONE</label><input id="Phone" name="Phone" type="tel" placeholder="+1 (555) 000-0000"></div>
+      <div class="field full"><label for="Inquiry Type">SERVICE OF INTEREST *</label><select id="Inquiry Type" name="Inquiry Type" required><option value="" disabled selected>Select service of interest</option><option>Data Center Sourcing</option><option>Procurement &amp; Delivery</option><option>Deployment &amp; Go-Live</option><option>Operations &amp; Maintenance</option><option>Recovery</option></select></div>
+      <div class="field"><label for="Budget Range">BUDGET RANGE</label><select id="Budget Range" name="Budget Range"><option value="" disabled selected>Select budget range</option><option>Under $50,000</option><option>$50,000–$250,000</option><option>$250,000–$1,000,000</option><option>Over $1,000,000</option><option>Not sure / Asset recovery</option></select></div>
+      <div class="field"><label for="Target Go-Live">TARGET GO-LIVE</label><select id="Target Go-Live" name="Target Go-Live"><option value="" disabled selected>Select timeline</option><option>As soon as possible</option><option>Within 1 month</option><option>1–3 months</option><option>3–6 months</option><option>Planning / Flexible</option></select></div>
+      <div class="field"><label for="Required Capacity (MW)">REQUIRED CAPACITY (MW)</label><input id="Required Capacity (MW)" name="Required Capacity (MW)" type="number" placeholder="e.g., 8 MW"></div>
+      <div class="field"><label for="Power per Rack (kW/rack)">POWER PER RACK <span class="unit">(kW/rack)</span></label><input id="Power per Rack (kW/rack)" name="Power per Rack (kW/rack)" type="number" placeholder="e.g., 80 kW/rack"></div>
+      <div class="field"><label for="Cooling Type">COOLING TYPE</label><input id="Cooling Type" name="Cooling Type" type="text" placeholder="Air, liquid, or hybrid"></div>
+      <div class="field"><label for="Preferred Region">PREFERRED REGION</label><input id="Preferred Region" name="Preferred Region" type="text" placeholder="e.g., Northern Virginia, Texas"></div>
+      <div class="field full"><label for="Project Details">PROJECT DETAILS *</label><textarea id="Project Details" name="Project Details" placeholder="Describe your requirements, equipment models and quantities, location, timeline, and any specific needs…" required></textarea></div>
+      <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+      <button class="btn btn-primary" type="submit">SUBMIT INQUIRY</button>
+      <p class="form-status" role="status"></p>
+    </form>
+    <div class="back"><a class="btn" href="index.html">BACK TO HOME</a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer bg-ink">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">IntraTech</p>
+        <p class="footer-tag">AI infrastructure partner for neoclouds — from site to recovery.</p>
+        <a class="footer-mail" href="mailto:kent@intratechinfra.com">kent@intratechinfra.com</a>
+      </div>
+      <div class="footer-col">
+        <h4>SERVICES</h4>
+        <ul>
+          <li><a href="data-center-sourcing.html" data-page="data-center-sourcing">Data Center Sourcing</a></li>
+          <li><a href="procurement.html" data-page="procurement">Procurement &amp; delivery</a></li>
+          <li><a href="deployment.html" data-page="deployment">Deployment &amp; go-live</a></li>
+          <li><a href="operations.html" data-page="operations">Operations &amp; maintenance</a></li>
+          <li><a href="it-recycling.html" data-page="it-recycling">Recovery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="inquiry.html">Request a quote</a></li>
+          <li><a href="inquiry.html">Submit your inventory</a></li>
+          <li><a href="inquiry.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
